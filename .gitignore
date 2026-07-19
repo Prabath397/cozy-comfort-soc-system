@@ -1,0 +1,90 @@
+# ----------------------------
+# .NET build files
+# ----------------------------
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains IDE
+.idea/
+
+# VS Code local settings
+.vscode/
+
+# ----------------------------
+# Python environment
+# ----------------------------
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ----------------------------
+# Logs
+# ----------------------------
+*.log
+*.err
+*.tmp
+*.temp
+
+# ----------------------------
+# Local application data
+# ----------------------------
+App_Data/
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# ----------------------------
+# Environment and secrets
+# ----------------------------
+.env
+.env.*
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+
+# ----------------------------
+# PHP dependencies
+# ----------------------------
+vendor/
+
+# ----------------------------
+# Node dependencies
+# ----------------------------
+node_modules/
+
+# ----------------------------
+# Windows files
+# ----------------------------
+Thumbs.db
+Desktop.ini
+
+# ----------------------------
+# Office temporary files
+# ----------------------------
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# ----------------------------
+# Archives
+# ----------------------------
+*.rar
+*.zip
+*.7z
+
+# ----------------------------
+# Academic submission files
+# ----------------------------
+st20318341_*

@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CozyComfort.Api", "src\CozyComfort.Api\CozyComfort.Api.csproj", "{C0D7CB6B-1F41-4D42-BBA2-56098C4F9F9E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CozyComfort.Tests", "tests\CozyComfort.Tests\CozyComfort.Tests.csproj", "{FE204CBA-5E3E-4E97-B37B-45B1626301B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C0D7CB6B-1F41-4D42-BBA2-56098C4F9F9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0D7CB6B-1F41-4D42-BBA2-56098C4F9F9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0D7CB6B-1F41-4D42-BBA2-56098C4F9F9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0D7CB6B-1F41-4D42-BBA2-56098C4F9F9E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE204CBA-5E3E-4E97-B37B-45B1626301B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE204CBA-5E3E-4E97-B37B-45B1626301B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE204CBA-5E3E-4E97-B37B-45B1626301B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE204CBA-5E3E-4E97-B37B-45B1626301B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
