@@ -31,6 +31,12 @@ The application connects customers, sellers, distributors and the manufacturer t
 |---|
 | <img src="Screenshots/Cart%20Page.png" alt="Shopping cart page" width="100%"> |
 
+### Admin Login Pages
+
+| Seller Login | Distributor Login | Manufacturer Login |
+|---|---|---|
+| <img src="Screenshots/Seller%20Login%20Page.png" alt="Seller login page" width="100%"> | <img src="Screenshots/Distributor%20Login%20Page.png" alt="Distributor login page" width="100%"> | <img src="Screenshots/Manufacturer%20Login%20Page.png" alt="Manufacturer login page" width="100%"> |
+
 ### Admin Dashboards
 
 | Seller Dashboard | Distributor Dashboard |
@@ -40,12 +46,6 @@ The application connects customers, sellers, distributors and the manufacturer t
 | Manufacturer Dashboard |
 |---|
 | <img src="Screenshots/Manufacturer%20Dashboard.png" alt="Manufacturer dashboard" width="100%"> |
-
-### Admin Login Pages
-
-| Seller Login | Distributor Login | Manufacturer Login |
-|---|---|---|
-| <img src="Screenshots/Seller%20Login%20Page.png" alt="Seller login page" width="100%"> | <img src="Screenshots/Distributor%20Login%20Page.png" alt="Distributor login page" width="100%"> | <img src="Screenshots/Manufacturer%20Login%20Page.png" alt="Manufacturer login page" width="100%"> |
 
 ### API Documentation
 
