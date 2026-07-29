@@ -19,6 +19,40 @@ The application connects customers, sellers, distributors and the manufacturer t
 - Entity Framework Core database migrations
 - Automated service tests
 
+## Screenshots
+
+### Customer Experience
+
+| Home Page | Products Page |
+|---|---|
+| <img src="Screenshots/Customer%20Home%20Page.png" alt="Customer home page" width="100%"> | <img src="Screenshots/Products%20Page.png" alt="Products page" width="100%"> |
+
+| Cart Page |
+|---|
+| <img src="Screenshots/Cart%20Page.png" alt="Shopping cart page" width="100%"> |
+
+### Admin Dashboards
+
+| Seller Dashboard | Distributor Dashboard |
+|---|---|
+| <img src="Screenshots/Seller%20Dashboard.png" alt="Seller dashboard" width="100%"> | <img src="Screenshots/Distributor%20Dashboard.png" alt="Distributor dashboard" width="100%"> |
+
+| Manufacturer Dashboard |
+|---|
+| <img src="Screenshots/Manufacturer%20Dashboard.png" alt="Manufacturer dashboard" width="100%"> |
+
+### Admin Login Pages
+
+| Seller Login | Distributor Login | Manufacturer Login |
+|---|---|---|
+| <img src="Screenshots/Seller%20Login%20Page.png" alt="Seller login page" width="100%"> | <img src="Screenshots/Distributor%20Login%20Page.png" alt="Distributor login page" width="100%"> | <img src="Screenshots/Manufacturer%20Login%20Page.png" alt="Manufacturer login page" width="100%"> |
+
+### API Documentation
+
+| Scalar API Documentation |
+|---|
+| <img src="Screenshots/API.png" alt="Scalar API documentation" width="100%"> |
+
 ## System Roles
 
 ### Customer
@@ -84,6 +118,7 @@ cozy-comfort-soc-system/
 │   ├── manufacturer-admin/
 │   └── shared/
 ├── database/
+├── Screenshots/
 ├── scripts/
 ├── src/
 │   └── CozyComfort.Api/
